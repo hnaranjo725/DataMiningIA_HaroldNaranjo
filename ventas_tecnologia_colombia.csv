@@ -1,0 +1,351 @@
+fecha,categoria,producto,cantidad,precio_unitario,dia_semana,ciudad,total_venta,mes
+2025-01-02,Laptops,Sony WH,5,1500000,Martes,Bogotá,7500000,January
+2025-01-02,Accesorios,Anker,5,1500000,Jueves,Bogotá,7500000,January
+2025-01-02,Laptops,Dell XPS,4,1800000,Miércoles,Bogotá,7200000,January
+2025-01-05,Smartphones,Anker,3,450000,Viernes,Cali,1350000,January
+2025-01-09,Smartphones,AirPods,3,450000,Sábado,Bogotá,1350000,January
+2025-01-09,Tablets,Dell XPS,5,1400000,Sábado,Medellín,7000000,January
+2025-01-13,Smartphones,AirPods,3,320000,Domingo,Bogotá,960000,January
+2025-01-14,Laptops,Samsung Galaxy,4,450000,Jueves,Bogotá,1800000,January
+2025-01-15,Smartphones,iPhone,2,850000,Martes,Medellín,1700000,January
+2025-01-15,Smartphones,Anker,1,1800000,Sábado,Medellín,1800000,January
+2025-01-21,Smartphones,Sony WH,5,320000,Viernes,Medellín,1600000,January
+2025-01-21,Laptops,Sony WH,1,1500000,Miércoles,Bogotá,1500000,January
+2025-01-22,Tablets,MacBook,4,1400000,Jueves,Bogotá,5600000,January
+2025-01-22,Laptops,MacBook,2,1500000,Lunes,Bogotá,3000000,January
+2025-01-27,Accesorios,Dell XPS,1,45000,Viernes,Bogotá,45000,January
+2025-01-28,Laptops,Anker,1,1500000,Lunes,Bogotá,1500000,January
+2025-01-28,Laptops,Anker,5,2200000,Miércoles,Cali,11000000,January
+2025-01-29,Accesorios,iPhone,2,2200000,Lunes,Bogotá,4400000,January
+2025-02-02,Tablets,Samsung Galaxy,3,850000,Jueves,Bogotá,2550000,February
+2025-02-02,Audífonos,iPad,2,320000,Viernes,Medellín,640000,February
+2025-02-04,Laptops,iPhone,3,45000,Sábado,Cali,135000,February
+2025-02-04,Audífonos,Samsung Galaxy,2,320000,Lunes,Bogotá,640000,February
+2025-02-05,Laptops,iPhone,3,1400000,Domingo,Medellín,4200000,February
+2025-02-06,Accesorios,MacBook,1,45000,Viernes,Bogotá,45000,February
+2025-02-07,Smartphones,MacBook,2,45000,Jueves,Bogotá,90000,February
+2025-02-08,Laptops,Dell XPS,2,850000,Miércoles,Bogotá,1700000,February
+2025-02-10,Laptops,Anker,3,1400000,Viernes,Bogotá,4200000,February
+2025-02-10,Tablets,Samsung Galaxy,5,320000,Jueves,Bogotá,1600000,February
+2025-02-11,Laptops,MacBook,1,850000,Martes,Bogotá,850000,February
+2025-02-13,Audífonos,Anker,2,450000,Jueves,Medellín,900000,February
+2025-02-13,Smartphones,iPhone,5,1400000,Lunes,Bogotá,7000000,February
+2025-02-14,Smartphones,MacBook,3,450000,Domingo,Bogotá,1350000,February
+2025-02-17,Accesorios,Sony WH,5,450000,Jueves,Medellín,2250000,February
+2025-02-18,Laptops,AirPods,3,850000,Viernes,Bogotá,2550000,February
+2025-02-19,Smartphones,iPad,3,450000,Domingo,Medellín,1350000,February
+2025-02-20,Accesorios,iPad,2,1500000,Miércoles,Bogotá,3000000,February
+2025-02-20,Laptops,AirPods,5,850000,Miércoles,Bogotá,4250000,February
+2025-02-21,Laptops,iPad,3,1500000,Lunes,Bogotá,4500000,February
+2025-02-21,Tablets,Dell XPS,4,850000,Martes,Bogotá,3400000,February
+2025-02-22,Audífonos,AirPods,2,850000,Viernes,Bogotá,1700000,February
+2025-02-22,Tablets,AirPods,5,45000,Lunes,Bogotá,225000,February
+2025-02-22,Smartphones,Anker,5,320000,Lunes,Medellín,1600000,February
+2025-02-23,Accesorios,Samsung Galaxy,1,1800000,Viernes,Cali,1800000,February
+2025-02-23,Laptops,AirPods,4,1400000,Jueves,Medellín,5600000,February
+2025-02-23,Tablets,MacBook,4,320000,Jueves,Bogotá,1280000,February
+2025-02-24,Laptops,Samsung Galaxy,3,1800000,Lunes,Bogotá,5400000,February
+2025-02-28,Smartphones,iPad,3,850000,Miércoles,Medellín,2550000,February
+2025-03-01,Laptops,iPad,2,1800000,Sábado,Bogotá,3600000,March
+2025-03-03,Smartphones,Sony WH,5,1500000,Miércoles,Bogotá,7500000,March
+2025-03-03,Audífonos,Dell XPS,1,850000,Lunes,Medellín,850000,March
+2025-03-04,Tablets,AirPods,5,450000,Martes,Bogotá,2250000,March
+2025-03-04,Accesorios,Sony WH,2,45000,Lunes,Bogotá,90000,March
+2025-03-06,Smartphones,Sony WH,5,1400000,Sábado,Medellín,7000000,March
+2025-03-07,Laptops,Dell XPS,1,2200000,Jueves,Medellín,2200000,March
+2025-03-09,Laptops,Anker,4,850000,Miércoles,Bogotá,3400000,March
+2025-03-13,Smartphones,Samsung Galaxy,4,1500000,Jueves,Cali,6000000,March
+2025-03-16,Laptops,Sony WH,3,2200000,Lunes,Bogotá,6600000,March
+2025-03-22,Laptops,MacBook,1,2200000,Sábado,Cali,2200000,March
+2025-03-22,Smartphones,iPhone,2,320000,Miércoles,Bogotá,640000,March
+2025-03-22,Accesorios,Anker,1,320000,Jueves,Medellín,320000,March
+2025-03-27,Laptops,Anker,2,1500000,Jueves,Bogotá,3000000,March
+2025-03-29,Smartphones,MacBook,1,2200000,Domingo,Bogotá,2200000,March
+2025-03-30,Smartphones,Samsung Galaxy,3,320000,Martes,Medellín,960000,March
+2025-04-02,Smartphones,Samsung Galaxy,4,1400000,Viernes,Bogotá,5600000,April
+2025-04-06,Smartphones,MacBook,2,320000,Domingo,Medellín,640000,April
+2025-04-06,Laptops,Samsung Galaxy,5,1400000,Miércoles,Medellín,7000000,April
+2025-04-07,Tablets,Anker,3,850000,Viernes,Bogotá,2550000,April
+2025-04-08,Smartphones,AirPods,2,850000,Lunes,Medellín,1700000,April
+2025-04-09,Laptops,iPhone,1,450000,Martes,Bogotá,450000,April
+2025-04-09,Laptops,AirPods,3,850000,Jueves,Bogotá,2550000,April
+2025-04-09,Smartphones,Dell XPS,1,850000,Jueves,Bogotá,850000,April
+2025-04-09,Accesorios,iPad,1,450000,Viernes,Cali,450000,April
+2025-04-10,Audífonos,iPhone,2,45000,Viernes,Bogotá,90000,April
+2025-04-11,Audífonos,MacBook,5,1500000,Lunes,Bogotá,7500000,April
+2025-04-11,Audífonos,iPhone,4,1400000,Viernes,Bogotá,5600000,April
+2025-04-13,Accesorios,MacBook,1,1800000,Viernes,Bogotá,1800000,April
+2025-04-13,Laptops,AirPods,5,2200000,Martes,Bogotá,11000000,April
+2025-04-14,Smartphones,iPhone,4,2200000,Lunes,Bogotá,8800000,April
+2025-04-16,Audífonos,iPhone,1,1800000,Martes,Medellín,1800000,April
+2025-04-17,Accesorios,AirPods,3,850000,Viernes,Medellín,2550000,April
+2025-04-18,Tablets,iPad,4,850000,Jueves,Bogotá,3400000,April
+2025-04-22,Accesorios,Samsung Galaxy,5,1800000,Miércoles,Medellín,9000000,April
+2025-04-22,Smartphones,iPhone,1,1800000,Jueves,Medellín,1800000,April
+2025-04-23,Accesorios,MacBook,1,320000,Miércoles,Medellín,320000,April
+2025-04-23,Laptops,Dell XPS,2,1800000,Viernes,Medellín,3600000,April
+2025-04-23,Smartphones,Dell XPS,5,1800000,Miércoles,Medellín,9000000,April
+2025-04-23,Smartphones,iPhone,2,1400000,Martes,Medellín,2800000,April
+2025-04-23,Smartphones,Dell XPS,3,320000,Miércoles,Bogotá,960000,April
+2025-04-26,Accesorios,Samsung Galaxy,4,2200000,Sábado,Bogotá,8800000,April
+2025-04-26,Tablets,Dell XPS,1,1500000,Martes,Cali,1500000,April
+2025-04-30,Laptops,MacBook,3,320000,Martes,Medellín,960000,April
+2025-05-01,Tablets,Samsung Galaxy,5,1800000,Miércoles,Bogotá,9000000,May
+2025-05-02,Smartphones,MacBook,5,850000,Lunes,Bogotá,4250000,May
+2025-05-03,Tablets,Samsung Galaxy,2,1400000,Jueves,Bogotá,2800000,May
+2025-05-04,Smartphones,iPhone,4,1800000,Jueves,Bogotá,7200000,May
+2025-05-06,Laptops,Sony WH,5,1800000,Domingo,Cali,9000000,May
+2025-05-08,Smartphones,Sony WH,1,45000,Jueves,Bogotá,45000,May
+2025-05-08,Smartphones,MacBook,4,320000,Martes,Medellín,1280000,May
+2025-05-08,Audífonos,AirPods,5,2200000,Lunes,Bogotá,11000000,May
+2025-05-09,Smartphones,Sony WH,3,1400000,Viernes,Bogotá,4200000,May
+2025-05-09,Smartphones,Samsung Galaxy,2,850000,Viernes,Bogotá,1700000,May
+2025-05-10,Laptops,Anker,1,1500000,Miércoles,Medellín,1500000,May
+2025-05-10,Laptops,MacBook,2,450000,Jueves,Bogotá,900000,May
+2025-05-11,Laptops,iPad,3,2200000,Martes,Bogotá,6600000,May
+2025-05-11,Smartphones,AirPods,1,45000,Sábado,Medellín,45000,May
+2025-05-11,Laptops,AirPods,5,45000,Domingo,Bogotá,225000,May
+2025-05-11,Smartphones,AirPods,3,45000,Sábado,Cali,135000,May
+2025-05-14,Tablets,Sony WH,3,450000,Domingo,Medellín,1350000,May
+2025-05-15,Audífonos,AirPods,2,2200000,Martes,Bogotá,4400000,May
+2025-05-15,Laptops,iPhone,1,320000,Sábado,Bogotá,320000,May
+2025-05-15,Audífonos,Samsung Galaxy,1,1500000,Sábado,Bogotá,1500000,May
+2025-05-16,Accesorios,Samsung Galaxy,4,450000,Lunes,Bogotá,1800000,May
+2025-05-17,Tablets,Sony WH,4,1400000,Viernes,Bogotá,5600000,May
+2025-05-19,Smartphones,MacBook,5,2200000,Jueves,Medellín,11000000,May
+2025-05-20,Laptops,iPad,1,1400000,Sábado,Bogotá,1400000,May
+2025-05-23,Smartphones,Sony WH,1,450000,Lunes,Bogotá,450000,May
+2025-05-24,Accesorios,MacBook,3,850000,Domingo,Bogotá,2550000,May
+2025-05-24,Audífonos,iPhone,1,45000,Martes,Medellín,45000,May
+2025-05-27,Smartphones,Sony WH,3,45000,Viernes,Bogotá,135000,May
+2025-05-27,Smartphones,MacBook,1,850000,Miércoles,Cali,850000,May
+2025-05-28,Laptops,Sony WH,3,1400000,Miércoles,Cali,4200000,May
+2025-05-28,Audífonos,iPad,3,45000,Sábado,Bogotá,135000,May
+2025-05-30,Laptops,Anker,2,320000,Domingo,Bogotá,640000,May
+2025-05-31,Tablets,iPad,4,450000,Lunes,Medellín,1800000,May
+2025-06-01,Smartphones,Anker,5,450000,Jueves,Bogotá,2250000,June
+2025-06-01,Laptops,Sony WH,2,320000,Sábado,Medellín,640000,June
+2025-06-01,Audífonos,AirPods,4,1400000,Lunes,Medellín,5600000,June
+2025-06-02,Smartphones,iPad,2,2200000,Viernes,Bogotá,4400000,June
+2025-06-06,Smartphones,MacBook,3,45000,Martes,Bogotá,135000,June
+2025-06-07,Tablets,Sony WH,5,1400000,Sábado,Bogotá,7000000,June
+2025-06-09,Laptops,Anker,1,1800000,Viernes,Bogotá,1800000,June
+2025-06-09,Accesorios,MacBook,3,450000,Domingo,Bogotá,1350000,June
+2025-06-09,Audífonos,Sony WH,4,850000,Lunes,Medellín,3400000,June
+2025-06-09,Laptops,iPhone,5,850000,Lunes,Cali,4250000,June
+2025-06-10,Accesorios,Anker,1,850000,Martes,Medellín,850000,June
+2025-06-10,Audífonos,Sony WH,2,1400000,Domingo,Medellín,2800000,June
+2025-06-10,Laptops,iPad,5,850000,Sábado,Bogotá,4250000,June
+2025-06-11,Laptops,MacBook,1,320000,Sábado,Bogotá,320000,June
+2025-06-12,Accesorios,Sony WH,5,850000,Domingo,Bogotá,4250000,June
+2025-06-12,Smartphones,iPad,4,1800000,Miércoles,Cali,7200000,June
+2025-06-14,Accesorios,iPhone,4,2200000,Viernes,Bogotá,8800000,June
+2025-06-16,Laptops,AirPods,1,450000,Lunes,Medellín,450000,June
+2025-06-18,Smartphones,Anker,2,1500000,Miércoles,Medellín,3000000,June
+2025-06-19,Smartphones,Sony WH,5,320000,Sábado,Bogotá,1600000,June
+2025-06-19,Smartphones,Samsung Galaxy,4,1400000,Jueves,Bogotá,5600000,June
+2025-06-20,Laptops,AirPods,4,450000,Sábado,Medellín,1800000,June
+2025-06-21,Smartphones,MacBook,1,320000,Domingo,Cali,320000,June
+2025-06-21,Smartphones,Dell XPS,2,1500000,Lunes,Bogotá,3000000,June
+2025-06-21,Laptops,Dell XPS,3,1500000,Sábado,Bogotá,4500000,June
+2025-06-24,Audífonos,MacBook,3,320000,Viernes,Medellín,960000,June
+2025-06-25,Laptops,iPad,5,2200000,Jueves,Medellín,11000000,June
+2025-06-28,Smartphones,iPhone,2,1400000,Domingo,Medellín,2800000,June
+2025-06-29,Accesorios,Samsung Galaxy,1,1400000,Domingo,Medellín,1400000,June
+2025-07-03,Tablets,iPad,5,1500000,Jueves,Medellín,7500000,July
+2025-07-06,Laptops,Dell XPS,5,450000,Jueves,Bogotá,2250000,July
+2025-07-06,Laptops,iPhone,3,1500000,Martes,Cali,4500000,July
+2025-07-06,Smartphones,Sony WH,5,450000,Jueves,Bogotá,2250000,July
+2025-07-07,Audífonos,iPad,3,1500000,Viernes,Bogotá,4500000,July
+2025-07-07,Smartphones,AirPods,4,1500000,Sábado,Medellín,6000000,July
+2025-07-08,Laptops,AirPods,5,320000,Lunes,Bogotá,1600000,July
+2025-07-09,Smartphones,Sony WH,4,45000,Lunes,Bogotá,180000,July
+2025-07-09,Smartphones,AirPods,2,850000,Domingo,Bogotá,1700000,July
+2025-07-09,Smartphones,MacBook,3,320000,Lunes,Bogotá,960000,July
+2025-07-10,Tablets,iPhone,5,2200000,Sábado,Medellín,11000000,July
+2025-07-11,Laptops,iPad,5,1800000,Miércoles,Medellín,9000000,July
+2025-07-13,Accesorios,MacBook,5,450000,Viernes,Medellín,2250000,July
+2025-07-14,Tablets,Sony WH,2,1500000,Lunes,Bogotá,3000000,July
+2025-07-17,Audífonos,Anker,3,850000,Jueves,Bogotá,2550000,July
+2025-07-17,Tablets,MacBook,2,320000,Martes,Medellín,640000,July
+2025-07-17,Tablets,iPad,2,450000,Miércoles,Bogotá,900000,July
+2025-07-18,Laptops,iPhone,2,320000,Sábado,Medellín,640000,July
+2025-07-20,Audífonos,iPhone,5,1400000,Domingo,Bogotá,7000000,July
+2025-07-20,Tablets,AirPods,5,850000,Martes,Cali,4250000,July
+2025-07-21,Laptops,AirPods,2,450000,Sábado,Bogotá,900000,July
+2025-07-22,Smartphones,Samsung Galaxy,1,45000,Viernes,Medellín,45000,July
+2025-07-25,Smartphones,Sony WH,5,2200000,Martes,Medellín,11000000,July
+2025-07-26,Audífonos,iPad,3,1500000,Domingo,Medellín,4500000,July
+2025-07-27,Tablets,iPhone,1,1800000,Domingo,Cali,1800000,July
+2025-07-27,Audífonos,AirPods,2,2200000,Sábado,Bogotá,4400000,July
+2025-07-27,Smartphones,Anker,3,1800000,Jueves,Medellín,5400000,July
+2025-08-01,Laptops,Dell XPS,2,450000,Lunes,Bogotá,900000,August
+2025-08-02,Accesorios,Dell XPS,3,1400000,Lunes,Bogotá,4200000,August
+2025-08-03,Tablets,iPad,5,45000,Domingo,Bogotá,225000,August
+2025-08-03,Laptops,iPad,1,45000,Jueves,Bogotá,45000,August
+2025-08-04,Accesorios,iPhone,5,450000,Martes,Bogotá,2250000,August
+2025-08-05,Audífonos,Sony WH,1,320000,Martes,Bogotá,320000,August
+2025-08-06,Audífonos,iPad,1,850000,Domingo,Bogotá,850000,August
+2025-08-06,Laptops,Dell XPS,4,450000,Jueves,Bogotá,1800000,August
+2025-08-06,Laptops,AirPods,1,320000,Viernes,Medellín,320000,August
+2025-08-08,Audífonos,iPhone,2,1800000,Viernes,Medellín,3600000,August
+2025-08-10,Laptops,iPad,5,1800000,Miércoles,Medellín,9000000,August
+2025-08-12,Audífonos,iPad,1,450000,Domingo,Bogotá,450000,August
+2025-08-13,Audífonos,Sony WH,2,1500000,Domingo,Bogotá,3000000,August
+2025-08-13,Tablets,Dell XPS,3,1800000,Lunes,Medellín,5400000,August
+2025-08-13,Accesorios,Sony WH,1,1800000,Miércoles,Medellín,1800000,August
+2025-08-14,Smartphones,Anker,3,850000,Jueves,Cali,2550000,August
+2025-08-15,Smartphones,iPhone,1,1500000,Martes,Bogotá,1500000,August
+2025-08-15,Accesorios,MacBook,2,320000,Lunes,Medellín,640000,August
+2025-08-18,Laptops,Anker,4,45000,Jueves,Medellín,180000,August
+2025-08-19,Laptops,iPad,2,1500000,Miércoles,Bogotá,3000000,August
+2025-08-19,Audífonos,MacBook,3,320000,Miércoles,Bogotá,960000,August
+2025-08-19,Laptops,Dell XPS,1,1500000,Domingo,Cali,1500000,August
+2025-08-19,Smartphones,Dell XPS,4,1400000,Lunes,Bogotá,5600000,August
+2025-08-21,Smartphones,Dell XPS,2,320000,Sábado,Bogotá,640000,August
+2025-08-21,Smartphones,Sony WH,2,1800000,Sábado,Cali,3600000,August
+2025-08-21,Laptops,iPad,5,1800000,Viernes,Cali,9000000,August
+2025-08-22,Laptops,Sony WH,3,2200000,Miércoles,Bogotá,6600000,August
+2025-08-24,Smartphones,MacBook,2,45000,Viernes,Bogotá,90000,August
+2025-08-25,Smartphones,Sony WH,2,2200000,Domingo,Medellín,4400000,August
+2025-08-25,Smartphones,AirPods,3,45000,Sábado,Medellín,135000,August
+2025-08-26,Laptops,Sony WH,3,450000,Lunes,Bogotá,1350000,August
+2025-08-28,Laptops,Dell XPS,3,45000,Jueves,Bogotá,135000,August
+2025-08-29,Tablets,Samsung Galaxy,3,1800000,Jueves,Bogotá,5400000,August
+2025-08-30,Audífonos,iPhone,4,1800000,Miércoles,Medellín,7200000,August
+2025-08-31,Laptops,Sony WH,5,1800000,Martes,Bogotá,9000000,August
+2025-09-01,Smartphones,Dell XPS,2,1500000,Martes,Medellín,3000000,September
+2025-09-04,Laptops,iPhone,4,850000,Viernes,Bogotá,3400000,September
+2025-09-09,Laptops,MacBook,3,320000,Miércoles,Bogotá,960000,September
+2025-09-09,Audífonos,Sony WH,3,450000,Jueves,Bogotá,1350000,September
+2025-09-09,Smartphones,Dell XPS,5,45000,Sábado,Cali,225000,September
+2025-09-09,Laptops,Sony WH,3,850000,Domingo,Medellín,2550000,September
+2025-09-10,Smartphones,iPad,5,850000,Viernes,Medellín,4250000,September
+2025-09-11,Audífonos,AirPods,1,1500000,Viernes,Bogotá,1500000,September
+2025-09-11,Smartphones,Samsung Galaxy,3,2200000,Jueves,Cali,6600000,September
+2025-09-12,Smartphones,AirPods,5,2200000,Jueves,Bogotá,11000000,September
+2025-09-12,Smartphones,Anker,1,1500000,Martes,Medellín,1500000,September
+2025-09-14,Smartphones,Samsung Galaxy,2,45000,Lunes,Bogotá,90000,September
+2025-09-15,Smartphones,Sony WH,5,450000,Jueves,Cali,2250000,September
+2025-09-16,Audífonos,MacBook,5,1800000,Jueves,Bogotá,9000000,September
+2025-09-16,Smartphones,Anker,5,45000,Jueves,Cali,225000,September
+2025-09-17,Smartphones,Samsung Galaxy,1,1400000,Miércoles,Medellín,1400000,September
+2025-09-18,Smartphones,AirPods,4,45000,Lunes,Bogotá,180000,September
+2025-09-20,Tablets,Samsung Galaxy,3,1800000,Jueves,Cali,5400000,September
+2025-09-21,Smartphones,Anker,1,45000,Miércoles,Bogotá,45000,September
+2025-09-21,Laptops,Samsung Galaxy,3,1500000,Viernes,Bogotá,4500000,September
+2025-09-22,Smartphones,Sony WH,4,1800000,Jueves,Bogotá,7200000,September
+2025-09-24,Smartphones,AirPods,3,1500000,Domingo,Cali,4500000,September
+2025-09-25,Tablets,Sony WH,3,1500000,Sábado,Bogotá,4500000,September
+2025-09-25,Laptops,AirPods,2,1500000,Sábado,Bogotá,3000000,September
+2025-09-27,Audífonos,Dell XPS,4,1800000,Domingo,Bogotá,7200000,September
+2025-09-28,Accesorios,Samsung Galaxy,2,45000,Miércoles,Cali,90000,September
+2025-09-28,Smartphones,Anker,2,1400000,Jueves,Bogotá,2800000,September
+2025-09-28,Audífonos,Sony WH,4,320000,Martes,Medellín,1280000,September
+2025-10-01,Smartphones,iPhone,1,320000,Lunes,Bogotá,320000,October
+2025-10-04,Accesorios,iPhone,1,45000,Martes,Bogotá,45000,October
+2025-10-04,Laptops,Dell XPS,5,320000,Lunes,Cali,1600000,October
+2025-10-07,Smartphones,Samsung Galaxy,2,320000,Jueves,Bogotá,640000,October
+2025-10-07,Laptops,Samsung Galaxy,3,320000,Viernes,Cali,960000,October
+2025-10-10,Accesorios,iPad,2,850000,Domingo,Bogotá,1700000,October
+2025-10-10,Tablets,Sony WH,5,1400000,Sábado,Bogotá,7000000,October
+2025-10-10,Audífonos,Anker,2,450000,Martes,Medellín,900000,October
+2025-10-11,Accesorios,Sony WH,4,850000,Domingo,Bogotá,3400000,October
+2025-10-11,Laptops,iPad,2,1500000,Sábado,Medellín,3000000,October
+2025-10-13,Laptops,Anker,1,1800000,Martes,Bogotá,1800000,October
+2025-10-16,Tablets,iPhone,1,2200000,Sábado,Bogotá,2200000,October
+2025-10-16,Laptops,iPhone,3,1400000,Sábado,Medellín,4200000,October
+2025-10-20,Audífonos,iPhone,5,450000,Martes,Bogotá,2250000,October
+2025-10-21,Audífonos,Anker,1,45000,Sábado,Bogotá,45000,October
+2025-10-21,Smartphones,iPad,5,850000,Miércoles,Bogotá,4250000,October
+2025-10-22,Laptops,Sony WH,2,1800000,Martes,Medellín,3600000,October
+2025-10-23,Tablets,Samsung Galaxy,1,450000,Sábado,Bogotá,450000,October
+2025-10-25,Laptops,MacBook,3,450000,Miércoles,Medellín,1350000,October
+2025-10-28,Smartphones,Anker,4,45000,Martes,Bogotá,180000,October
+2025-10-31,Laptops,iPad,1,1400000,Viernes,Bogotá,1400000,October
+2025-10-31,Audífonos,iPhone,5,320000,Viernes,Bogotá,1600000,October
+2025-10-31,Smartphones,Anker,5,320000,Sábado,Medellín,1600000,October
+2025-10-31,Smartphones,MacBook,3,2200000,Domingo,Bogotá,6600000,October
+2025-11-03,Smartphones,Sony WH,4,1400000,Domingo,Medellín,5600000,November
+2025-11-03,Accesorios,iPad,2,320000,Martes,Bogotá,640000,November
+2025-11-04,Smartphones,AirPods,5,2200000,Viernes,Bogotá,11000000,November
+2025-11-05,Tablets,MacBook,1,1400000,Sábado,Bogotá,1400000,November
+2025-11-06,Smartphones,Dell XPS,3,850000,Jueves,Bogotá,2550000,November
+2025-11-06,Smartphones,AirPods,1,1400000,Domingo,Bogotá,1400000,November
+2025-11-10,Accesorios,iPhone,4,2200000,Jueves,Bogotá,8800000,November
+2025-11-11,Accesorios,iPhone,3,450000,Jueves,Bogotá,1350000,November
+2025-11-12,Laptops,Sony WH,4,2200000,Domingo,Medellín,8800000,November
+2025-11-14,Audífonos,Sony WH,2,320000,Lunes,Bogotá,640000,November
+2025-11-14,Smartphones,AirPods,3,1500000,Jueves,Medellín,4500000,November
+2025-11-16,Audífonos,Samsung Galaxy,2,1500000,Jueves,Medellín,3000000,November
+2025-11-20,Smartphones,Sony WH,5,2200000,Jueves,Medellín,11000000,November
+2025-11-21,Smartphones,Dell XPS,5,1500000,Jueves,Bogotá,7500000,November
+2025-11-22,Smartphones,iPhone,2,320000,Domingo,Cali,640000,November
+2025-11-23,Smartphones,Anker,1,1500000,Domingo,Medellín,1500000,November
+2025-11-23,Audífonos,AirPods,4,1500000,Martes,Cali,6000000,November
+2025-11-24,Audífonos,Anker,3,850000,Sábado,Medellín,2550000,November
+2025-11-25,Smartphones,iPhone,2,1400000,Miércoles,Cali,2800000,November
+2025-11-27,Laptops,MacBook,3,45000,Domingo,Cali,135000,November
+2025-11-27,Smartphones,MacBook,5,450000,Sábado,Medellín,2250000,November
+2025-12-04,Audífonos,Dell XPS,4,1800000,Viernes,Bogotá,7200000,December
+2025-12-04,Smartphones,iPad,2,2200000,Sábado,Medellín,4400000,December
+2025-12-04,Laptops,iPad,3,1400000,Jueves,Bogotá,4200000,December
+2025-12-06,Smartphones,AirPods,3,850000,Lunes,Bogotá,2550000,December
+2025-12-06,Laptops,iPhone,2,45000,Sábado,Bogotá,90000,December
+2025-12-06,Accesorios,iPhone,1,850000,Viernes,Cali,850000,December
+2025-12-09,Accesorios,Sony WH,5,2200000,Sábado,Bogotá,11000000,December
+2025-12-10,Smartphones,AirPods,3,320000,Miércoles,Cali,960000,December
+2025-12-10,Smartphones,iPad,4,320000,Sábado,Cali,1280000,December
+2025-12-11,Smartphones,MacBook,1,1800000,Domingo,Medellín,1800000,December
+2025-12-11,Audífonos,MacBook,3,1500000,Domingo,Bogotá,4500000,December
+2025-12-12,Laptops,MacBook,2,2200000,Martes,Medellín,4400000,December
+2025-12-12,Smartphones,Anker,4,2200000,Martes,Bogotá,8800000,December
+2025-12-12,Smartphones,Samsung Galaxy,5,2200000,Sábado,Medellín,11000000,December
+2025-12-12,Smartphones,Dell XPS,4,1500000,Sábado,Cali,6000000,December
+2025-12-14,Audífonos,Anker,3,1500000,Domingo,Cali,4500000,December
+2025-12-15,Smartphones,Anker,1,1400000,Domingo,Bogotá,1400000,December
+2025-12-15,Smartphones,MacBook,5,1400000,Martes,Bogotá,7000000,December
+2025-12-15,Audífonos,Samsung Galaxy,1,2200000,Sábado,Medellín,2200000,December
+2025-12-17,Smartphones,Anker,1,450000,Lunes,Bogotá,450000,December
+2025-12-18,Smartphones,Sony WH,1,1800000,Martes,Medellín,1800000,December
+2025-12-18,Smartphones,Anker,3,320000,Martes,Medellín,960000,December
+2025-12-25,Smartphones,Samsung Galaxy,3,850000,Domingo,Bogotá,2550000,December
+2025-12-25,Laptops,Dell XPS,4,850000,Domingo,Bogotá,3400000,December
+2025-12-26,Accesorios,iPhone,1,1800000,Martes,Medellín,1800000,December
+2025-12-26,Tablets,Sony WH,1,1400000,Miércoles,Cali,1400000,December
+2025-12-26,Smartphones,Samsung Galaxy,4,320000,Martes,Medellín,1280000,December
+2025-12-26,Tablets,Anker,2,1800000,Miércoles,Cali,3600000,December
+2025-12-30,Smartphones,AirPods,4,1800000,Miércoles,Cali,7200000,December
+2025-12-31,Audífonos,MacBook,3,1800000,Lunes,Bogotá,5400000,December
+2026-01-01,Laptops,Sony WH,4,850000,Jueves,Bogotá,3400000,January
+2026-01-02,Smartphones,iPhone,2,450000,Domingo,Cali,900000,January
+2026-01-02,Tablets,Samsung Galaxy,3,1500000,Sábado,Bogotá,4500000,January
+2026-01-04,Accesorios,iPad,2,320000,Sábado,Bogotá,640000,January
+2026-01-06,Smartphones,MacBook,1,45000,Miércoles,Medellín,45000,January
+2026-01-07,Smartphones,Samsung Galaxy,4,320000,Martes,Cali,1280000,January
+2026-01-08,Accesorios,Anker,4,45000,Viernes,Bogotá,180000,January
+2026-01-09,Smartphones,Samsung Galaxy,1,850000,Viernes,Bogotá,850000,January
+2026-01-10,Audífonos,Anker,3,320000,Jueves,Bogotá,960000,January
+2026-01-12,Smartphones,Anker,4,45000,Martes,Bogotá,180000,January
+2026-01-14,Accesorios,Anker,1,320000,Miércoles,Cali,320000,January
+2026-01-15,Audífonos,Samsung Galaxy,4,850000,Martes,Bogotá,3400000,January
+2026-01-15,Smartphones,MacBook,4,2200000,Lunes,Bogotá,8800000,January
+2026-01-19,Smartphones,iPad,1,450000,Lunes,Bogotá,450000,January
+2026-01-19,Accesorios,Anker,2,2200000,Martes,Cali,4400000,January
+2026-01-20,Smartphones,AirPods,4,1500000,Lunes,Cali,6000000,January
+2026-01-20,Accesorios,iPad,4,2200000,Jueves,Medellín,8800000,January
+2026-01-20,Tablets,Dell XPS,1,1800000,Domingo,Bogotá,1800000,January
+2026-01-21,Smartphones,Dell XPS,4,450000,Miércoles,Cali,1800000,January
+2026-01-21,Accesorios,MacBook,2,450000,Lunes,Medellín,900000,January
+2026-01-21,Audífonos,Samsung Galaxy,5,1800000,Miércoles,Cali,9000000,January
+2026-01-22,Laptops,Sony WH,5,850000,Sábado,Bogotá,4250000,January
+2026-01-23,Laptops,MacBook,1,320000,Viernes,Bogotá,320000,January
+2026-01-23,Laptops,MacBook,5,450000,Viernes,Bogotá,2250000,January
+2026-01-23,Accesorios,Dell XPS,4,1400000,Jueves,Cali,5600000,January
+2026-01-25,Smartphones,iPad,2,320000,Viernes,Medellín,640000,January
+2026-01-27,Audífonos,Anker,1,1500000,Lunes,Bogotá,1500000,January
+2026-01-27,Tablets,Anker,2,2200000,Jueves,Bogotá,4400000,January
+2026-01-28,Laptops,iPad,2,320000,Sábado,Cali,640000,January
+2026-01-30,Audífonos,Samsung Galaxy,4,1500000,Lunes,Bogotá,6000000,January
+2026-02-02,Laptops,iPhone,2,1800000,Sábado,Bogotá,3600000,February
+2026-02-02,Audífonos,Sony WH,5,2200000,Sábado,Medellín,11000000,February
